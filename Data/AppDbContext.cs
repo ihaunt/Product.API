@@ -13,3 +13,4 @@ namespace MinhaApi.Api.Data
         public DbSet<Product> Products => Set<Product>();
     }
 }
+// configure DbSet 
